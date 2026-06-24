@@ -1,0 +1,6 @@
+{
+  "name": "EduPredict AI",
+  "description": "An AIML decision-support system and student success early-warning diagnostic platform with personalized task prescriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
